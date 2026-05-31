@@ -1,0 +1,41 @@
+# Dartコードを静的解析するアナライザの設定。
+# `flutter analyze` で実行され、IDE上にも警告として表示されます。
+# 参考: https://dart.dev/tools/analysis
+
+# Flutterアプリ向けの推奨Lintセットを有効化。
+include: package:flutter_lints/flutter.yaml
+
+# Formatter（`dart format`）の設定。
+formatter:
+  # 1行あたりの最大幅。
+  page_width: 80
+
+analyzer:
+  # 型安全性をより厳格にチェックする。
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+  errors:
+    # TODOコメントを情報レベル（エラーにしない）。
+    todo: ignore
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+
+linter:
+  # flutter_lints に追加するルール。
+  # 全ルールの一覧: https://dart.dev/lints
+  rules:
+    - always_declare_return_types
+    - avoid_print
+    - prefer_single_quotes
+    - prefer_const_constructors
+    - prefer_const_constructors_in_immutables
+    - prefer_const_declarations
+    - prefer_final_locals
+    - prefer_relative_imports
+    - require_trailing_commas
+    - sort_child_properties_last
+    - unawaited_futures
+    - use_key_in_widget_constructors
