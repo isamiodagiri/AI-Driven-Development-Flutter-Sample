@@ -31,6 +31,9 @@ analyzer:
   exclude:
     - "**/*.g.dart"
     - "**/*.freezed.dart"
+    # サンプル/別パッケージはアプリ本体の解析対象外（独立してdart analyzeする）。
+    - "examples/**"
+    - "tools/**"
 
 linter:
   # flutter_lints に追加するルール。

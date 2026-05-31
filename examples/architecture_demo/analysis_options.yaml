@@ -1,0 +1,17 @@
+plugins:
+  sample_lints:
+    path: ../../tools/sample_lints
+    diagnostics:
+      domain_depends_on_core_only: true
+      repository_dependency_boundary: true
+      usecase_dependency_boundary: true
+      feature_dependency_boundary: true
+      design_system_dependency_boundary: true
+      no_sibling_repository_import: true
+      no_sibling_usecase_import: true
+      no_notifier_to_notifier_import: true
+      domain_only_contains_domain: true
+      feature_only_view_notifier_state: true
+      view_import_scope: true
+      state_has_no_logic: true
+      no_entity_reference_in_view_state: true
