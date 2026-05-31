@@ -5,6 +5,15 @@
 # Flutterアプリ向けの推奨Lintセットを有効化。
 include: package:flutter_lints/flutter.yaml
 
+# 自作のアナライザプラグイン（カスタムLint）を有効化。
+# 実装は tools/sample_lints。各ルールは diagnostics で個別にON/OFFできる。
+plugins:
+  sample_lints:
+    path: tools/sample_lints
+    diagnostics:
+      avoid_empty_set_state: true
+      prefer_debug_print: true
+
 # Formatter（`dart format`）の設定。
 formatter:
   # 1行あたりの最大幅。

@@ -4,8 +4,11 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
-echo "▶ 依存関係を取得..."
+echo "▶ アプリの依存関係を取得..."
 flutter pub get
+
+echo "▶ カスタムLint(tools/sample_lints)の依存関係を取得..."
+(cd tools/sample_lints && dart pub get)
 
 echo "▶ Git フックを有効化 (.githooks)..."
 git config core.hooksPath .githooks
