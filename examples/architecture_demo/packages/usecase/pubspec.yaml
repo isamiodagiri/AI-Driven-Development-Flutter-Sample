@@ -1,0 +1,9 @@
+name: usecase
+publish_to: none
+environment:
+  sdk: ^3.10.0
+resolution: workspace
+dependencies:
+  repository: any
+  domain: any
+  core: any

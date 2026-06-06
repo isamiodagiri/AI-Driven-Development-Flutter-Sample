@@ -1,0 +1,10 @@
+name: feature
+publish_to: none
+environment:
+  sdk: ^3.10.0
+resolution: workspace
+dependencies:
+  usecase: any
+  domain: any
+  core: any
+  design_system: any

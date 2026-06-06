@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# コミット前にフォーマットと静的解析をチェックする pre-commit フック。
+# 有効化: git config core.hooksPath .githooks  （または ./tool/setup.sh）
+set -euo pipefail
+
+echo "▶ dart format チェック..."
+if ! dart format --output=none --set-exit-if-changed .; then
+  echo "✗ 未フォーマットのファイルがあります。'dart format .' を実行してください。" >&2
+  exit 1
+fi
+
+echo "▶ flutter analyze..."
+if ! flutter analyze; then
+  echo "✗ 静的解析でエラーが見つかりました。" >&2
+  exit 1
+fi
+
+echo "✓ pre-commit チェックを通過しました。"
