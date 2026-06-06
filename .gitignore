@@ -119,3 +119,6 @@ app.*.symbols
 !/dev/ci/**/Gemfile.lock
 # CLAUDE.md はグローバルの ~/.gitignore_global で除外されているため、このリポジトリでは除外解除する。
 !CLAUDE.md
+
+# README.md もグローバル ~/.gitignore_global で除外されているため、このリポジトリでは除外解除する。
+!README.md
