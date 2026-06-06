@@ -5,6 +5,7 @@ import 'src/fixes/replace_print_with_debug_print.dart';
 import 'src/rules/avoid_empty_set_state.dart';
 import 'src/rules/dependency_boundaries.dart';
 import 'src/rules/feature_view_import_rules.dart';
+import 'src/rules/naming_convention.dart';
 import 'src/rules/placement_rules.dart';
 import 'src/rules/prefer_debug_print.dart';
 import 'src/rules/sibling_isolation.dart';
@@ -39,6 +40,7 @@ class _SampleLintsPlugin extends Plugin {
     // グループC: 配置・構造。
     registry.registerWarningRule(DomainOnlyContainsDomain());
     registry.registerWarningRule(FeatureOnlyViewNotifierState());
+    registry.registerWarningRule(LayerNamingConvention());
 
     // グループD: 意味的ルール。
     registry.registerWarningRule(ViewImportScope());

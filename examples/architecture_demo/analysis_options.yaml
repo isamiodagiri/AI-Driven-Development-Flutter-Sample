@@ -12,6 +12,7 @@ plugins:
       no_notifier_to_notifier_import: true
       domain_only_contains_domain: true
       feature_only_view_notifier_state: true
+      layer_naming_convention: true
       view_import_scope: true
       state_has_no_logic: true
       no_entity_reference_in_view_state: true

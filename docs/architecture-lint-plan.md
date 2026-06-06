@@ -124,6 +124,7 @@ Lintは「自分がどの層・どの項目・どの役割に属すか」を以�
 |---|---|---|---|
 | `domain_only_contains_domain` | domain層 | Widget/Notifier/Repository実装/UseCase 等、ドメイン以外の宣言の配置 | domainにはドメイン層のものだけ |
 | `feature_only_view_notifier_state` | feature層 各機能dir | `view`/`notifier`/`state` 以外の責務（Repository/UseCase実装等）の配置 | featureにはView/Notifier/Stateだけ |
+| `layer_naming_convention` | repository/usecase/feature各役割 | ファイル名・クラス名のサフィックス不一致（例 repository層が `*_repository.dart`/`*Repository` でない） | 適切な階層に適切な命名 |
 
 ### グループD: 意味的（セマンティック）ルール
 
